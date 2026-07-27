@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* ===========================
+   Root Variables
+=========================== */
+
+:root {
+  --primary: #1b5e20;
+  --secondary: #2e7d32;
+  --accent: #84cc16;
+  --background: #f8faf7;
+  --dark: #16361f;
+  --text: #1f2937;
+}
+
+/* ===========================
+   Global
+=========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e7d32;
+  border-radius: 50px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2f7;
+}
