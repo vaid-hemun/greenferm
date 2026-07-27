@@ -1,5 +1,5 @@
 import MainLayout from "../layouts/MainLayout";
-import SEO from "../seo/SEO";
+import SEO from "../seo/seo";
 import Hero from "../components/hero/Hero";
 import HeroStats from "../components/hero/HeroStats";
 import About from "../components/about/About";
